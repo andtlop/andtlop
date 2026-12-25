@@ -28,7 +28,7 @@ I set up servers and networks, and I like knowing exactly why they work. I'm in 
 
 | Project | What it does | Built with | Status |
 |---|---|---|---|
-| **[LCD35-drivers](https://github.com/andrestlm/LCD35-drivers)** | Gets 3.5" SPI touchscreens working on a Raspberry Pi 5. The vendor's installer replaces your whole boot configuration; mine adds one marked block, backs up what it touches and uninstalls cleanly. | Bash, Raspberry Pi OS, Kali | Released, GPL-2.0 |
+| **[LCD35-drivers](https://github.com/andtlop/LCD35-drivers)** | Gets 3.5" SPI touchscreens working on a Raspberry Pi 5. The vendor's installer replaces your whole boot configuration; mine adds one marked block, backs up what it touches and uninstalls cleanly. | Bash, Raspberry Pi OS, Kali | Released, GPL-2.0 |
 | **HackyBox** | A pocket security lab, made in a team of four. It will scan our own lab machines and store each result with its SHA-256 hash, so any tampering shows. The Pi, key-only SSH and the touchscreen already work. | Kali, Python, PHP, MariaDB | In progress |
 | **Touch panel** | A 3.5" control panel for my desk: music, notes, PC control, home services and a pet that lives inside. It only listens on the Pi itself. | Python, aiohttp, systemd | Rewriting v2 |
 | **Home server** | Pi-hole, Jellyfin, Uptime Kuma and a file manager, each in its own container. One script installs it all and asks before each step. | Docker Compose, Bash | In progress |
@@ -83,14 +83,14 @@ The next three labs. I haven't built them yet; this is the plan.
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/andrestlm/andrestlm/output/snake-dark.svg">
-    <img src="https://raw.githubusercontent.com/andrestlm/andrestlm/output/snake.svg" alt="Snake eating my contribution graph">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/andtlop/andtlop/output/snake-dark.svg">
+    <img src="https://raw.githubusercontent.com/andtlop/andtlop/output/snake.svg" alt="Snake eating my contribution graph">
   </picture>
 </div>
 
 ## 🌐 Contact
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/andrestlm)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/andtlop)
 
 <!-- Add when ready:
 [![Email](https://img.shields.io/badge/Email-1F7A45?style=for-the-badge)](mailto:YOUR-EMAIL)

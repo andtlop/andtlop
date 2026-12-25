@@ -28,7 +28,7 @@ Monto servidores y redes, y me gusta saber exactamente por qué funcionan. Estud
 
 | Proyecto | Qué hace | Hecho con | Estado |
 |---|---|---|---|
-| **[LCD35-drivers](https://github.com/andrestlm/LCD35-drivers)** | Hace funcionar las pantallas táctiles SPI de 3,5" en una Raspberry Pi 5. El instalador del fabricante sustituye toda la configuración de arranque; el mío añade un bloque marcado, guarda copia de lo que toca y se desinstala limpio. | Bash, Raspberry Pi OS, Kali | Publicado, GPL-2.0 |
+| **[LCD35-drivers](https://github.com/andtlop/LCD35-drivers)** | Hace funcionar las pantallas táctiles SPI de 3,5" en una Raspberry Pi 5. El instalador del fabricante sustituye toda la configuración de arranque; el mío añade un bloque marcado, guarda copia de lo que toca y se desinstala limpio. | Bash, Raspberry Pi OS, Kali | Publicado, GPL-2.0 |
 | **HackyBox** | Un laboratorio de seguridad de bolsillo, en un equipo de cuatro. Revisará los equipos de nuestro laboratorio y guardará cada resultado con su huella SHA-256, para que se note si alguien lo toca. Ya funcionan la Pi, el SSH solo con clave y la pantalla táctil. | Kali, Python, PHP, MariaDB | En curso |
 | **Panel táctil** | Un panel de 3,5" para mi escritorio: música, notas, control del PC, servicios de casa y una mascota que vive dentro. Solo escucha en la propia Pi. | Python, aiohttp, systemd | Reescribiendo la v2 |
 | **Servidor en casa** | Pi-hole, Jellyfin, Uptime Kuma y un gestor de archivos, cada uno en su contenedor. Un script lo instala todo y pregunta antes de cada paso. | Docker Compose, Bash | En curso |
@@ -83,14 +83,14 @@ Los tres próximos laboratorios. Aún no los he montado; este es el plan.
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/andrestlm/andrestlm/output/snake-dark.svg">
-    <img src="https://raw.githubusercontent.com/andrestlm/andrestlm/output/snake.svg" alt="Serpiente que se come mi gráfico de contribuciones">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/andtlop/andtlop/output/snake-dark.svg">
+    <img src="https://raw.githubusercontent.com/andtlop/andtlop/output/snake.svg" alt="Serpiente que se come mi gráfico de contribuciones">
   </picture>
 </div>
 
 ## 🌐 Contacto
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/andrestlm)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/andtlop)
 
 <!-- Añadir cuando estén:
 [![Correo](https://img.shields.io/badge/Correo-1F7A45?style=for-the-badge)](mailto:TU-CORREO)

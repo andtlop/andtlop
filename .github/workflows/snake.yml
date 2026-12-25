@@ -2,7 +2,8 @@
 name: Contribution snake
 on:
   schedule:
-    - cron: "17 5 * * *"
+    - cron: "0 0 * * *"  # cada día a las 00:00, hora de España
+      timezone: "Europe/Madrid"
   workflow_dispatch:
   push:
     branches: [main]
@@ -13,7 +14,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - uses: Platane/snk/svg-only@v3
+      - uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3.5.0, versión fija
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |

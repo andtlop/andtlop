@@ -1,5 +1,5 @@
-<h1 align="center"><img src="./img/wave.gif" width="25" alt=""> ¡Hola! Soy Andrés ✦✮💫</h1>
-<p align="center"><a href="./README.md">English</a> | Español</p>
+<h1 align="center"><img src="./img/wave.webp" width="52" height="52" align="absmiddle" alt=""> ¡Hola! Soy Andrés ✦✮💫</h1>
+<p align="center"><a href="./README.md">English</a> | Español | <a href="https://portfolio.andtlop.workers.dev/">Mi web</a></p>
 
 <p><picture>
   <source media="(max-width: 600px)" srcset="./img/banner-movil.svg">
@@ -11,7 +11,7 @@
   <img src="./img/fastfetch.svg" width="100%" alt="Resumen: Linux y Windows Server, Bash y PowerShell, Python y PHP, Apache, IIS, BIND9, Docker, MariaDB. En Murcia, España.">
 </picture></p>
 
-## <img src="./img/sobremi.gif" width="30" alt=""> ⌞ Sobre mí ⌝
+## <img src="./img/sobremi.webp" width="44" height="44" align="absmiddle" alt=""> ⌞ Sobre mí ⌝
 <img align="right" src="./img/gif_lado.gif" width="230" alt="">
 
 Monto servidores y redes, y me gusta saber exactamente por qué funcionan. Estudio 2.º de **ASIR** (Administración de Sistemas Informáticos en Red).
@@ -19,12 +19,12 @@ Monto servidores y redes, y me gusta saber exactamente por qué funcionan. Estud
 - 🛠️ Aprendo construyendo. En casa tengo una Raspberry Pi 5 con servicios de verdad, y cuando uno se cae, el soporte soy yo.
 - 📏 Mido antes de decir que algo va mejor. Mi panel táctil ha pasado de gastar un 11,1 % de un núcleo en reposo a un 1,8 %.
 - ↩️ Dejo siempre un camino de vuelta. Mis instaladores hacen copia primero y se pueden deshacer.
-- 📝 Lo documento. He convertido el temario de segundo en 24 guías de estudio para mis compañeros.
+- 📝 Lo documento. He convertido el temario de segundo en [24 guías de estudio](https://portfolio.andtlop.workers.dev/apuntes/index.html) para mis compañeros.
 - 🔎 **Busco prácticas o un primer empleo en sistemas, redes o soporte.**
 
 <br clear="right"/>
 
-## <img src="./img/proyectos.gif" width="30" alt=""> ⌞ Proyectos ⌝
+## <img src="./img/proyectos.webp" width="44" height="44" align="absmiddle" alt=""> ⌞ Proyectos ⌝
 
 | Proyecto | Qué hace | Hecho con | Estado |
 |---|---|---|---|
@@ -33,7 +33,7 @@ Monto servidores y redes, y me gusta saber exactamente por qué funcionan. Estud
 | **Panel táctil** | Un panel de 3,5" para mi escritorio: música, notas, control del PC, servicios de casa y una mascota que vive dentro. Solo escucha en la propia Pi. | Python, aiohttp, systemd | Reescribiendo la v2 |
 | **Servidor en casa** | Pi-hole, Jellyfin, Uptime Kuma y un gestor de archivos, cada uno en su contenedor. Un script lo instala todo y pregunta antes de cada paso. | Docker Compose, Bash | En curso |
 
-## <img src="./img/herramientas.gif" width="30" alt=""> ⌞ Herramientas y tecnologías ⌝
+## <img src="./img/herramientas.webp" width="44" height="44" align="absmiddle" alt=""> ⌞ Herramientas y tecnologías ⌝
 
 Lo que puedo asumir con lo que ya sé. He practicado las piezas en clase o en casa; todavía no he hecho estos trabajos para una empresa.
 
@@ -47,7 +47,7 @@ Lo que puedo asumir con lo que ya sé. He practicado las piezas en clase o en ca
 | Saber si alguien cambió un archivo | Comparar huellas y avisar, en Linux y en Windows | Bash, PowerShell |
 | Los datos en orden | Diseñar consultas, procedimientos, disparadores y permisos, y una aplicación pequeña en PHP encima | MariaDB, PHP |
 
-## <img src="./img/stacks.gif" width="30" alt=""> ⌞ Stacks ❀˖° ⌝
+## <img src="./img/stacks.webp" width="44" height="44" align="absmiddle" alt=""> ⌞ Stacks ❀˖° ⌝
 
 **Sistemas**<br/>
 ![Debian](https://img.shields.io/badge/Debian-A81D33?style=for-the-badge&logo=debian&logoColor=white) ![Kali Linux](https://img.shields.io/badge/Kali%20Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white) ![Arch Linux](https://img.shields.io/badge/Arch%20Linux-1793D1?style=for-the-badge&logo=archlinux&logoColor=white) ![Windows Server](https://img.shields.io/badge/Windows%20Server-0078D4?style=for-the-badge)
@@ -64,14 +64,14 @@ Lo que puedo asumir con lo que ya sé. He practicado las piezas en clase o en ca
 **Hardware y herramientas**<br/>
 ![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white) ![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white) ![MQTT](https://img.shields.io/badge/MQTT-660066?style=for-the-badge&logo=mqtt&logoColor=white) ![Git](https://img.shields.io/badge/Git-F03C2E?style=for-the-badge&logo=git&logoColor=white)
 
-## <img src="./img/aprendiendo.gif" width="30" alt=""> ⌞ Aprendiendo ahora ⌝
+## <img src="./img/aprendiendo.webp" width="44" height="44" align="absmiddle" alt=""> ⌞ Aprendiendo ahora ⌝
 
 - **Alta disponibilidad** y cortafuegos, en el módulo de seguridad
 - **Automatización en MariaDB** con procedimientos, disparadores y eventos
 - **IoT** con el ESP32: sensores, wifi y MQTT
 - **Bases de ataque** en Hack The Box, TryHackMe y DockerLabs, para defender mejor
 
-## <img src="./img/objetivos.gif" width="30" alt=""> ⌞ Objetivos ⌝
+## <img src="./img/objetivos.webp" width="44" height="44" align="absmiddle" alt=""> ⌞ Objetivos ⌝
 
 Los tres próximos laboratorios. Aún no los he montado; este es el plan.
 
@@ -79,7 +79,7 @@ Los tres próximos laboratorios. Aún no los he montado; este es el plan.
 - [ ] Una web que **aguanta la caída de cualquier servidor**: dos Apache detrás de HAProxy y Keepalived
 - [ ] **Copias 3-2-1** con restic que cada mes restauran un archivo al azar, porque una copia sin probar no cuenta
 
-## 🐍 Contribuciones
+## <img src="./img/serpiente.webp" width="44" height="44" align="absmiddle" alt=""> ⌞ Contribuciones ⌝
 
 <div align="center">
   <picture>
@@ -88,8 +88,9 @@ Los tres próximos laboratorios. Aún no los he montado; este es el plan.
   </picture>
 </div>
 
-## 🌐 Contacto
+## <img src="./img/saludo.webp" width="44" height="44" align="absmiddle" alt=""> ⌞ Contacto ⌝
 
+[![Web](https://img.shields.io/badge/Web-1F7A45?style=for-the-badge)](https://portfolio.andtlop.workers.dev/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/andtlop)
 
 <!-- Añadir cuando estén:

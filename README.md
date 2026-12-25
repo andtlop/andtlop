@@ -1,5 +1,5 @@
-<h1 align="center"><img src="./img/wave.gif" width="25" alt=""> Hey! I'm Andrés ✦✮💫</h1>
-<p align="center">English | <a href="./README.es.md">Español</a></p>
+<h1 align="center"><img src="./img/wave.webp" width="52" height="52" align="absmiddle" alt=""> Hey! I'm Andrés ✦✮💫</h1>
+<p align="center">English | <a href="./README.es.md">Español</a> | <a href="https://portfolio.andtlop.workers.dev/en">My website</a></p>
 
 <p><picture>
   <source media="(max-width: 600px)" srcset="./img/banner-movil.svg">
@@ -11,7 +11,7 @@
   <img src="./img/fastfetch.svg" width="100%" alt="Summary: Linux and Windows Server, Bash and PowerShell, Python and PHP, Apache, IIS, BIND9, Docker, MariaDB. Based in Murcia, Spain.">
 </picture></p>
 
-## <img src="./img/sobremi.gif" width="30" alt=""> ⌞ About me ⌝
+## <img src="./img/sobremi.webp" width="44" height="44" align="absmiddle" alt=""> ⌞ About me ⌝
 <img align="right" src="./img/gif_lado.gif" width="230" alt="">
 
 I set up servers and networks, and I like knowing exactly why they work. I'm in the second year of **ASIR**, the Spanish higher diploma in networked systems administration.
@@ -19,12 +19,12 @@ I set up servers and networks, and I like knowing exactly why they work. I'm in 
 - 🛠️ I learn by building. My Raspberry Pi 5 runs real services at home, and when one breaks, I'm the support team.
 - 📏 I measure before I say something is better. My touch panel went from 11.1% to 1.8% of a CPU core at idle.
 - ↩️ I leave a way back. My installers make a backup first and can be fully undone.
-- 📝 I write things down. I turned my second-year coursework into 24 study guides for my classmates.
+- 📝 I write things down. I turned my second-year coursework into [24 study guides](https://portfolio.andtlop.workers.dev/apuntes/index.html) (in Spanish) for my classmates.
 - 🔎 **I'm looking for an internship or a first job in systems, networks or IT support.**
 
 <br clear="right"/>
 
-## <img src="./img/proyectos.gif" width="30" alt=""> ⌞ Projects ⌝
+## <img src="./img/proyectos.webp" width="44" height="44" align="absmiddle" alt=""> ⌞ Projects ⌝
 
 | Project | What it does | Built with | Status |
 |---|---|---|---|
@@ -33,7 +33,7 @@ I set up servers and networks, and I like knowing exactly why they work. I'm in 
 | **Touch panel** | A 3.5" control panel for my desk: music, notes, PC control, home services and a pet that lives inside. It only listens on the Pi itself. | Python, aiohttp, systemd | Rewriting v2 |
 | **Home server** | Pi-hole, Jellyfin, Uptime Kuma and a file manager, each in its own container. One script installs it all and asks before each step. | Docker Compose, Bash | In progress |
 
-## <img src="./img/herramientas.gif" width="30" alt=""> ⌞ Tools & Technologies ⌝
+## <img src="./img/herramientas.webp" width="44" height="44" align="absmiddle" alt=""> ⌞ Tools & Technologies ⌝
 
 What I can take on with what I already know. I have practised the building blocks in class labs or at home; I haven't done these jobs for a company yet.
 
@@ -47,7 +47,7 @@ What I can take on with what I already know. I have practised the building block
 | To know if a file was changed | Compare hashes and raise a warning, on Linux and Windows | Bash, PowerShell |
 | Data in order | Design queries, procedures, triggers and permissions, and a small PHP app on top | MariaDB, PHP |
 
-## <img src="./img/stacks.gif" width="30" alt=""> ⌞ Stacks ❀˖° ⌝
+## <img src="./img/stacks.webp" width="44" height="44" align="absmiddle" alt=""> ⌞ Stacks ❀˖° ⌝
 
 **Systems**<br/>
 ![Debian](https://img.shields.io/badge/Debian-A81D33?style=for-the-badge&logo=debian&logoColor=white) ![Kali Linux](https://img.shields.io/badge/Kali%20Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white) ![Arch Linux](https://img.shields.io/badge/Arch%20Linux-1793D1?style=for-the-badge&logo=archlinux&logoColor=white) ![Windows Server](https://img.shields.io/badge/Windows%20Server-0078D4?style=for-the-badge)
@@ -64,14 +64,14 @@ What I can take on with what I already know. I have practised the building block
 **Hardware and tools**<br/>
 ![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white) ![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white) ![MQTT](https://img.shields.io/badge/MQTT-660066?style=for-the-badge&logo=mqtt&logoColor=white) ![Git](https://img.shields.io/badge/Git-F03C2E?style=for-the-badge&logo=git&logoColor=white)
 
-## <img src="./img/aprendiendo.gif" width="30" alt=""> ⌞ Currently learning ⌝
+## <img src="./img/aprendiendo.webp" width="44" height="44" align="absmiddle" alt=""> ⌞ Currently learning ⌝
 
 - **High availability** and firewalls, in my security module
 - **MariaDB automation** with procedures, triggers and events
 - **IoT** with the ESP32: sensors, Wi-Fi and MQTT
 - **Offensive basics** on Hack The Box, TryHackMe and DockerLabs, to defend better
 
-## <img src="./img/objetivos.gif" width="30" alt=""> ⌞ Objectives ⌝
+## <img src="./img/objetivos.webp" width="44" height="44" align="absmiddle" alt=""> ⌞ Objectives ⌝
 
 The next three labs. I haven't built them yet; this is the plan.
 
@@ -79,7 +79,7 @@ The next three labs. I haven't built them yet; this is the plan.
 - [ ] A website that **survives losing any one server**: two Apache servers behind HAProxy and Keepalived
 - [ ] **3-2-1 backups** with restic that restore a random file every month, because an untested backup doesn't count
 
-## 🐍 Contributions
+## <img src="./img/serpiente.webp" width="44" height="44" align="absmiddle" alt=""> ⌞ Contributions ⌝
 
 <div align="center">
   <picture>
@@ -88,8 +88,9 @@ The next three labs. I haven't built them yet; this is the plan.
   </picture>
 </div>
 
-## 🌐 Contact
+## <img src="./img/saludo.webp" width="44" height="44" align="absmiddle" alt=""> ⌞ Contact ⌝
 
+[![Website](https://img.shields.io/badge/Website-1F7A45?style=for-the-badge)](https://portfolio.andtlop.workers.dev/en)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/andtlop)
 
 <!-- Add when ready:
